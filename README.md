@@ -77,6 +77,8 @@ bash scripts/infer.sh \
   --mimi-model /path/to/mimi-diagnostics
 ```
 
+https://github.com/user-attachments/assets/d88042f7-a92e-4cfe-8329-563a12629849
+
 ## 推理音频结果
 
 ![推理音频结果 1](https://github.com/user-attachments/assets/11df38c9-8baf-4bf5-9b14-4dd54b5818e1)
